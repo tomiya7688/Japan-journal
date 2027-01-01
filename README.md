@@ -4,3 +4,5 @@
 移動手段：徒歩、走行、船、バイク、タクシー、レンタカー、電車。
 [基本設計](docs/design.md) / [ワールド生成](docs/world.md) / [交通設計](docs/transport.md) / [時間・睡眠設計](docs/time-and-sleep.md)
 現時点は設計段階。Godot 4 + Blender を推奨暫定構成とし、実装・性能検証は今後行う。
+
+[都道府県別ランドマーク一覧](docs/landmarks/README.md)
